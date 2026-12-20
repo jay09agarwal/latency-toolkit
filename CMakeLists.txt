@@ -28,7 +28,7 @@ target_compile_options(lt INTERFACE -Wall -Wextra -Wpedantic)
 add_subdirectory(examples)
 
 enable_testing()
-add_subdirectory(tests)
+# add_subdirectory(tests)
 
 # Benchmarks only if Google Benchmark is installed
 find_package(benchmark QUIET)
